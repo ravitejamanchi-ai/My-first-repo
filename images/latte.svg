@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <defs>
+    <radialGradient id="background"><stop stop-color="#eadcc7"/><stop offset="1" stop-color="#c5af91"/></radialGradient>
+    <radialGradient id="coffee"><stop stop-color="#ca9257"/><stop offset=".8" stop-color="#a76430"/><stop offset="1" stop-color="#754420"/></radialGradient>
+    <linearGradient id="cup" x2="1" y2="1"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#c8c8b3"/></linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h640v480H0z"/>
+  <path d="M0 365 640 290M0 390l640-75" stroke="#ad9374" opacity=".16" stroke-width="2"/>
+  <ellipse cx="330" cy="279" rx="171" ry="128" fill="#604c35" opacity=".23" filter="url(#shadow)"/>
+  <circle cx="309" cy="240" r="155" fill="#ddd8c5"/><circle cx="309" cy="235" r="146" fill="#f3f0e2"/><circle cx="309" cy="235" r="126" fill="none" stroke="#d7d2bd" stroke-width="2"/>
+  <path d="M399 196c85-31 93 66 8 64" fill="none" stroke="#c7c7b2" stroke-width="29"/><path d="M400 190c75-27 86 59 7 59" fill="none" stroke="#faf9ed" stroke-width="22"/>
+  <circle cx="305" cy="226" r="106" fill="url(#cup)"/><circle cx="305" cy="222" r="94" fill="url(#coffee)" stroke="#fffbea" stroke-width="7"/>
+  <g fill="#f7e9c9">
+    <path d="M306 278c-16-19-60-30-56-53 4-21 39-12 56 10 16-22 52-31 56-10 4 23-39 34-56 53Z"/>
+    <path d="M306 250c-13-15-47-24-43-42 4-16 30-10 43 7 13-17 40-23 43-7 4 18-30 27-43 42Z" stroke="#b57b45" stroke-width="3"/>
+    <path d="M306 224c-10-12-34-18-32-31 3-13 22-8 32 5 10-13 29-18 32-5 2 13-22 19-32 31Z" stroke="#b57b45" stroke-width="3"/>
+    <path d="m306 192-4 97 8 9" fill="none" stroke="#f7e9c9" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g fill="#61432e" transform="rotate(30 490 365)"><ellipse cx="490" cy="365" rx="10" ry="16"/><path d="M490 351q-6 14 0 28" fill="none" stroke="#b58a61" stroke-width="2"/><ellipse cx="520" cy="347" rx="9" ry="14"/><path d="M520 335q-5 12 0 24" fill="none" stroke="#b58a61" stroke-width="2"/></g>
+</svg>

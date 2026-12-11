@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e6c6b6"/><stop offset="1" stop-color="#c29f8b"/></linearGradient><linearGradient id="cake" x2="0" y2="1"><stop stop-color="#f2d69a"/><stop offset=".6" stop-color="#dfae63"/><stop offset="1" stop-color="#b87b3c"/></linearGradient><radialGradient id="top"><stop stop-color="#e4b770"/><stop offset=".8" stop-color="#cb9047"/><stop offset="1" stop-color="#efcc8d"/></radialGradient><filter id="shadow"><feGaussianBlur stdDeviation="11"/></filter></defs>
+  <path fill="url(#bg)" d="M0 0h640v480H0z"/><path d="m0 312 640 91v77H0" fill="#f0ddca" opacity=".25"/>
+  <ellipse cx="324" cy="346" rx="200" ry="45" fill="#64432b" opacity=".23" filter="url(#shadow)"/>
+  <ellipse cx="317" cy="320" rx="208" ry="78" fill="#d7d5c9"/><ellipse cx="317" cy="311" rx="207" ry="76" fill="#f4f1e4"/><ellipse cx="317" cy="311" rx="178" ry="59" fill="none" stroke="#e0ded1" stroke-width="2"/>
+  <path d="M177 275v24c0 59 280 59 280 0v-24Z" fill="url(#cake)"/><ellipse cx="317" cy="275" rx="140" ry="48" fill="url(#top)"/>
+  <path d="M181 242v25c0 59 273 59 273 0v-25Z" fill="url(#cake)"/><ellipse cx="317" cy="242" rx="137" ry="47" fill="url(#top)"/>
+  <path d="M185 209v24c0 59 265 59 265 0v-24Z" fill="url(#cake)"/><ellipse cx="317" cy="209" rx="133" ry="47" fill="url(#top)"/>
+  <path d="M190 177v24c0 58 255 58 255 0v-24Z" fill="url(#cake)"/><ellipse cx="317" cy="177" rx="128" ry="46" fill="url(#top)"/>
+  <path d="M266 161q45-26 94 0 33 12 13 26-12 6-9 30v29q-7 17-15 0v-38q-8-10-18 1l-6 77q-9 18-16-1l-3-78q-11-15-35-16-32-16-5-30Z" fill="#965125" opacity=".85"/>
+  <path d="m293 143 43-8 25 17-44 10Z" fill="#ffebae"/><path d="m293 143 24 19v13l-24-18Z" fill="#e3bd6c"/><path d="m317 162 44-10v13l-44 10Z" fill="#f4d78d"/>
+  <g fill="#3e4565" stroke="#2d3550" stroke-width="2"><circle cx="258" cy="161" r="14"/><circle cx="280" cy="151" r="13"/><circle cx="264" cy="141" r="12"/><circle cx="434" cy="319" r="13"/><circle cx="457" cy="323" r="12"/></g>
+  <g fill="#81829a"><circle cx="254" cy="157" r="4"/><circle cx="276" cy="147" r="3"/><circle cx="430" cy="315" r="3"/></g>
+  <path d="M364 132q38-27 51 9-10 31-37 33Z" fill="#b74438"/><path d="m373 132 14-13 4 13 14-3-11 13" fill="#56744b"/>
+  <g fill="#f5cf8c"><circle cx="381" cy="145" r="1.5"/><circle cx="395" cy="149" r="1.5"/><circle cx="387" cy="159" r="1.5"/><circle cx="406" cy="141" r="1.5"/></g>
+</svg>

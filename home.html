@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#183c32">
+  <title>Daybreak Coffee | A little joy, freshly brewed.</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{--green:#183c32;--cream:#f7f6f0;--orange:#d9643b;--muted:#777a70;--line:#dedfd5}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--cream);color:var(--green);font-family:'DM Sans',sans-serif}button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:4px}button:disabled{cursor:not-allowed;opacity:.45}img{display:block;width:100%;height:100%;object-fit:cover}.wrap{max-width:1240px;margin:auto;padding:0 48px}.top-note{text-align:center;background:var(--green);color:#fff;font-size:11px;letter-spacing:1.3px;padding:10px 12px}.top-note span{color:#d8b98a}header{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.header-inner{height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:9px}.brand svg{width:37px;height:37px}.brand-name{font-family:Manrope,sans-serif;font-size:25px;font-weight:800;letter-spacing:-1.3px}.brand small{display:block;text-align:center;font-size:8px;letter-spacing:3.1px;margin-top:1px}nav{display:flex;align-items:center;gap:34px;font-size:12px;font-weight:600}nav a:hover{color:var(--orange)}.cart-toggle{display:flex;align-items:center;gap:10px;background:transparent;border:1px solid #bec7bb;border-radius:6px;padding:11px 15px;color:var(--green);font-size:12px;font-weight:600}.cart-toggle svg{width:16px;height:16px}.cart-count{background:var(--green);color:white;min-width:20px;height:20px;display:grid;place-items:center;border-radius:50%;font-size:10px}
+    .hero{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding-top:51px;padding-bottom:55px}.eyebrow{display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:2.1px;font-size:10px;font-weight:700}.eyebrow::before{content:"";width:6px;height:6px;background:var(--orange);border-radius:50%}h1{font-family:Manrope,sans-serif;font-size:65px;font-weight:500;line-height:1.08;letter-spacing:-3.7px;margin:21px 0}h1 em{font-family:Georgia,serif;color:var(--orange);font-weight:400}.hero-copy>p{font-size:14px;color:#72766e;line-height:1.9;max-width:340px}.primary{border:0;background:var(--green);color:white;border-radius:5px;padding:16px 22px;display:inline-flex;align-items:center;justify-content:center;gap:29px;font-size:12px;font-weight:600}.primary:hover{background:#285447}.hero-actions{display:flex;align-items:center;gap:23px;margin-top:28px}.hero-actions>span{font-size:10px;color:var(--muted);display:flex;align-items:center;gap:6px}.live-dot{height:6px;width:6px;border-radius:50%;background:#738660}.social-proof{margin-top:33px;display:flex;align-items:center;gap:12px}.avatars{display:flex;padding-left:6px}.avatar{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:2px solid var(--cream);margin-left:-6px;background:#d9b69b;font-size:10px;color:var(--green);font-weight:700}.avatar:nth-child(2){background:#b4c3a6}.avatar:nth-child(3){background:#decda5}.rating{font-size:10px;color:#777a70}.stars{color:#bd6d36;letter-spacing:2px;font-size:11px;margin-bottom:3px}.rating strong{color:var(--green)}.hero-visual{position:relative;height:430px}.hero-photo{border-radius:130px 12px 12px 12px;overflow:hidden;background:#d3b99a}.hero-photo img{object-position:center 55%}.round-badge{position:absolute;right:-20px;top:24px;width:91px;height:91px;border-radius:50%;background:#e8c884;border:5px solid var(--cream);display:flex;align-items:center;justify-content:center;flex-direction:column;transform:rotate(12deg);font-size:9px;text-transform:uppercase;letter-spacing:1px;line-height:1.7}.round-badge b{font-size:27px;font-weight:400;line-height:1.2}.photo-label{position:absolute;bottom:22px;left:-28px;background:var(--cream);padding:16px 19px;border:1px solid var(--line);border-radius:7px;box-shadow:0 6px 20px #0000000a;display:flex;align-items:center;gap:13px;font-size:11px}.photo-label .bean{font-size:26px;color:var(--orange)}.photo-label small{display:block;font-size:9px;color:var(--muted);margin-top:5px}.benefit-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.benefits{display:flex;justify-content:space-between;gap:20px;padding-top:21px;padding-bottom:21px}.benefits span{display:flex;align-items:center;gap:10px;font-size:10px;font-weight:500;letter-spacing:.2px}.benefits svg{width:19px;height:19px;stroke:#718065;fill:none;stroke-width:1.5}
+    .menu-section{padding-top:63px;padding-bottom:65px}.section-top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}.section-kicker{font-size:9px;color:var(--orange);text-transform:uppercase;font-weight:700;letter-spacing:2px}h2{font-family:Manrope,sans-serif;font-weight:500;font-size:36px;letter-spacing:-1.4px;margin:11px 0}.section-top p{font-size:12px;color:var(--muted);margin:0 0 7px;line-height:1.7}.menu-toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:26px 0}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);border-radius:5px;background:transparent;color:#72766e;font-size:11px;padding:11px 18px}.filter.active{background:var(--green);color:#fff;border-color:var(--green)}.filter:hover:not(.active){border-color:var(--green);color:var(--green)}.menu-note{font-size:10px;color:#85877d}.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fcfcf7;transition:transform .2s,box-shadow .2s}.product:hover{transform:translateY(-4px);box-shadow:0 8px 20px #183c3210}.product-photo{height:185px;position:relative;overflow:hidden;background:#dfd7c7}.product-photo img{transition:transform .5s}.product:hover img{transform:scale(1.05)}.tag{position:absolute;left:12px;top:12px;border-radius:3px;background:#f8f6ec;padding:6px 8px;font-size:8px;letter-spacing:.6px;text-transform:uppercase;font-weight:700}.tag.orange{background:var(--orange);color:white}.product-body{padding:17px 16px}.product-category{text-transform:uppercase;font-size:8px;letter-spacing:1.4px;color:#929486}.product h3{font-size:15px;letter-spacing:-.3px;margin:7px 0}.product p{font-size:10px;color:var(--muted);line-height:1.65;margin:0;min-height:33px}.product-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:15px}.price{font-size:14px;font-weight:600}.add-button{width:29px;height:29px;border:1px solid #c9d0c0;color:var(--green);background:transparent;border-radius:50%;font-size:20px;line-height:1;display:grid;place-items:center}.add-button:hover{background:var(--green);color:#fff}.menu-foot{text-align:center;margin:25px 0 0;font-size:10px;color:var(--muted)}.menu-foot span{color:var(--orange)}
+    .story{display:grid;grid-template-columns:.9fr 1.1fr;background:#eaece1;border-radius:9px;overflow:hidden;margin-bottom:63px}.story-image{min-height:270px;max-height:300px}.story-copy{padding:39px 44px}.story-copy h2{font-size:29px;line-height:1.25;margin:13px 0}.story-copy p{color:#71766a;font-size:12px;line-height:1.85;max-width:350px}.story-signature{font-family:Georgia,serif;font-style:italic;font-size:20px;margin-top:19px}.story-signature small{font-family:'DM Sans',sans-serif;font-size:9px;font-style:normal;color:var(--muted);display:block;margin-top:7px}.visit{display:flex;justify-content:space-between;align-items:center;gap:28px;border-top:1px solid var(--line);padding-top:28px;padding-bottom:28px}.visit h3{font-size:15px;font-weight:500;margin:0 0 7px}.visit p{font-size:10px;color:var(--muted);margin:0;line-height:1.8}.visit-info{text-align:right}footer{background:var(--green);color:#ecedde;padding:25px 0}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-logo{font-family:Manrope,sans-serif;font-size:19px;font-weight:700;letter-spacing:-.8px}footer p{font-size:9px;color:#b5c3b4}
+    dialog{border:0;border-radius:12px;padding:0;background:var(--cream);color:var(--green);width:min(480px,calc(100% - 28px));max-height:90dvh;box-shadow:0 20px 80px #0003}dialog::backdrop{background:#10291fc2;backdrop-filter:blur(4px)}.dialog-header{display:flex;justify-content:space-between;align-items:center;padding:23px 25px;border-bottom:1px solid var(--line)}.dialog-header h2{font-size:23px;margin:0}.close-button{border:0;background:transparent;color:var(--green);font-size:26px;padding:0 5px}.dialog-content{padding:23px 25px}.cart-items{list-style:none;padding:0;margin:0;max-height:33dvh;overflow:auto}.cart-item{display:flex;gap:13px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.cart-item img{width:52px;height:58px;border-radius:5px}.cart-item-detail{flex:1}.cart-item h3{font-size:13px;margin:0 0 7px}.cart-item p{font-size:11px;margin:0;color:var(--muted)}.quantity{display:flex;align-items:center;gap:12px;font-size:12px}.quantity button{border:1px solid var(--line);border-radius:4px;width:26px;height:26px;background:transparent;color:var(--green)}.remove-button{background:none;border:0;text-decoration:underline;color:var(--muted);font-size:10px;padding:5px 0}.cart-total{display:flex;justify-content:space-between;font-size:17px;font-weight:600;padding:22px 0 8px}.checkout-note{font-size:11px;color:var(--muted);line-height:1.7}.checkout label{display:block;font-size:12px;font-weight:600;margin:22px 0 8px}.checkout input{width:100%;padding:13px;border:1px solid #bdc5b7;border-radius:5px;background:#fff;color:var(--green)}.checkout .primary{width:100%;margin-top:15px}.empty-cart{font-size:14px;color:var(--muted);text-align:center;padding:32px 0}.confirmation{text-align:center}.success-icon{width:55px;height:55px;margin:0 auto 15px;border-radius:50%;display:grid;place-items:center;background:#e0e6d5;font-size:27px}.confirmation h3{font-family:Manrope,sans-serif;font-size:24px;margin:12px 0}.confirmation p{font-size:13px;line-height:1.8;color:var(--muted)}.order-summary{text-align:left;font-size:12px;line-height:1.8;background:#eaece1;border-radius:6px;padding:16px;margin:20px 0}.order-summary ul{padding-left:17px;margin:8px 0}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);padding:13px 21px;border-radius:7px;background:var(--green);color:white;font-size:12px;z-index:30;box-shadow:0 4px 20px #0002;opacity:0;transition:.2s;pointer-events:none;max-width:calc(100% - 32px);text-align:center}.toast.visible{opacity:1;transform:translate(-50%,0)}[hidden]{display:none!important}
+    .hero-photo{height:100%}
+    @media(min-width:1450px){.hero{padding-top:65px;padding-bottom:65px}.hero-visual{height:465px}}
+    @media(max-width:1000px){.wrap{padding-left:30px;padding-right:30px}h1{font-size:52px}.hero{gap:32px}.hero-visual{height:400px}.menu-grid{gap:15px}.product-photo{height:155px}.product-body{padding:14px 12px}.benefits span{font-size:9px}.story-copy{padding:30px}.hero-actions{gap:14px}.hero-actions>span{font-size:9px}}
+    @media(max-width:760px){.wrap{padding-left:22px;padding-right:22px}.header-inner{height:74px}nav{gap:18px}nav a:not(:first-child){display:none}.brand-name{font-size:22px}.brand svg{width:31px}.cart-toggle{padding:9px 11px}.cart-toggle .cart-word{display:none}.hero{grid-template-columns:1fr;padding-top:36px;gap:35px;padding-bottom:32px}.hero-copy>p{max-width:440px}h1{font-size:58px;max-width:490px}.hero-visual{height:370px;margin-left:15px;margin-right:10px}.hero-photo{border-radius:100px 10px 10px 10px}.hero-photo img{object-position:center 58%}.round-badge{right:-13px}.photo-label{left:-15px}.social-proof{margin-top:25px}.benefits{display:grid;grid-template-columns:1fr 1fr;gap:20px}.benefits span{font-size:10px}.menu-section{padding-top:40px;padding-bottom:40px}.section-top{display:block}.section-top p{margin-top:12px}h2{font-size:31px}.menu-toolbar{align-items:flex-start}.menu-note{display:none}.filter{padding:10px 13px}.menu-grid{grid-template-columns:1fr 1fr;gap:17px}.product-photo{height:190px}.product-body{padding:16px}.story{grid-template-columns:1fr;margin-bottom:35px}.story-image{height:230px;min-height:0}.story-copy{padding:30px}.story-copy p{max-width:none}.visit{align-items:flex-start}.footer-inner{flex-wrap:wrap}footer p{margin:0}}
+    @media(max-width:420px){h1{font-size:49px}.brand-name{font-size:20px}.header-inner{gap:12px}nav{font-size:11px}.hero-visual{height:310px}.product-photo{height:150px}.product-body{padding:12px}.product h3{font-size:13px}.filters{gap:6px}.filter{padding:10px 11px;font-size:10px}.visit{display:block}.visit-info{text-align:left;margin-top:20px}.hero-actions{gap:13px}.primary{padding:15px 19px}.top-note{font-size:9px}.footer-inner{gap:14px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="top-note">GOOD MORNINGS START HERE. <span>GREAT COFFEE, EVEN BETTER COMPANY.</span></div>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="Daybreak Coffee home">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 25h30M9 22a11 11 0 0 1 22 0M20 3v5M6 9l4 4M34 9l-4 4M2 19h5M33 19h5M10 30h20M14 35h12"/></svg>
+        <span><span class="brand-name">daybreak</span><small>COFFEE & COMPANY</small></span>
+      </a>
+      <nav aria-label="Main navigation"><a href="#menu">Our menu</a><a href="#story">Our story</a><a href="#visit">Visit us</a></nav>
+      <button class="cart-toggle" id="open-cart" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M9 8V5a3 3 0 0 1 6 0v3"/></svg><span class="cart-word">Your bag</span><span class="cart-count" id="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <div class="eyebrow">Your daily dose of good</div>
+        <h1 id="hero-heading">A little joy.<br>A fresh <em>start.</em><br>A better brew.</h1>
+        <p>Thoughtfully sourced coffee, feel-good bites, and a little space to slow down. Your kind of morning, made fresh.</p>
+        <div class="hero-actions"><a class="primary" href="#menu">Explore the menu <span aria-hidden="true">&#8599;</span></a><span><i class="live-dot"></i> Made fresh. Always.</span></div>
+        <div class="social-proof"><div class="avatars" aria-hidden="true"><span class="avatar">JL</span><span class="avatar">AK</span><span class="avatar">MS</span></div><div class="rating"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><strong>Good coffee.</strong> Happy people.</div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1100&q=85" alt="Freshly brewed coffee in a ceramic cup on a warm wooden table" fetchpriority="high"></div>
+        <div class="round-badge" aria-label="Brewed with love"><span>A daily ritual</span><b>&#9728;</b><span>Brewed with love</span></div>
+        <div class="photo-label"><span class="bean" aria-hidden="true">&#10043;</span><div>Small batch. Big heart.<small>Specialty beans, roasted with intention.</small></div></div>
+      </div>
+    </section>
+    <div class="benefit-strip">
+      <div class="wrap benefits">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4C8 2 3 10 7 16s15 1 12-12Z"/><path d="m5 21 10-12M10 14v-4m0 4h5"/></svg>Ethically sourced beans</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-6Zm13 1h2a3 3 0 0 1 0 6h-2M7 6V3m4 3V1m4 5V3"/></svg>Freshly brewed, just for you</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13c0-6 7-10 9-5 2-5 9-1 9 5 0 4-9 9-9 9s-9-5-9-9Z"/></svg>Made with a whole lot of love</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10l2 14H5L7 7Zm2 0V5a3 3 0 0 1 6 0v2"/></svg>Order ahead. Skip the wait.</span>
+      </div>
+    </div>
+    <section class="wrap menu-section" id="menu" aria-labelledby="menu-heading">
+      <div class="section-top"><div><div class="section-kicker">Fresh picks, happy sips</div><h2 id="menu-heading">Find your new usual.</h2></div><p>Something comforting. Something delicious.<br>A little something for every kind of day.</p></div>
+      <div class="menu-toolbar"><div class="filters" role="group" aria-label="Filter menu"><button class="filter active" data-category="all" aria-pressed="true" type="button">All the good stuff</button><button class="filter" data-category="coffee" aria-pressed="false" type="button">Coffees</button><button class="filter" data-category="breakfast" aria-pressed="false" type="button">Breakfast</button><button class="filter" data-category="beverage" aria-pressed="false" type="button">Beverages</button></div><span class="menu-note">Freshly prepared &#183; Always delicious</span></div>
+      <div class="menu-grid" id="menu-grid"></div>
+      <p class="menu-foot"><span>&#10043;</span> A little note: please let our team know about any allergies before ordering.</p>
+    </section>
+    <section class="wrap" id="story" aria-labelledby="story-heading">
+      <div class="story">
+        <div class="story-image"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=80" alt="Warm and inviting neighborhood coffee shop interior" loading="lazy"></div>
+        <div class="story-copy"><div class="section-kicker">More than a coffee stop</div><h2 id="story-heading">Your neighborhood.<br>Your little corner of calm.</h2><p>We believe the best things in life are simple. A really good cup of coffee. Food made with care. A familiar face. At Daybreak, there's always a seat for you.</p><div class="story-signature">See you in the morning.<small>With love, the Daybreak crew</small></div></div>
+      </div>
+    </section>
+    <section class="wrap visit" id="visit" aria-labelledby="visit-heading"><div><h3 id="visit-heading">Good days begin at Daybreak.</h3><p>Your neighborhood coffee & company.<br>Come for a cup. Stay for a while.</p></div><div class="visit-info"><h3>Make yourself at home.</h3><p>Monday - Friday: 7am - 6pm<br>Saturday - Sunday: 8am - 5pm</p></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="footer-logo" href="#">daybreak<span aria-hidden="true"> &#9728;</span></a><p>A good day starts with a good cup.</p><p>&copy; <span id="year"></span> Daybreak Coffee & Company</p></div></footer>
+  <dialog id="cart-dialog" aria-labelledby="cart-title">
+    <div class="dialog-header"><h2 id="cart-title">Your little pick-me-up.</h2><button class="close-button" id="close-cart" type="button" aria-label="Close shopping bag">&times;</button></div>
+    <div class="dialog-content" id="cart-content">
+      <p id="empty-cart" class="empty-cart">Your bag is waiting for something good.<br>Add a little joy from our menu.</p>
+      <ul class="cart-items" id="cart-items" aria-label="Items in your bag"></ul>
+      <form class="checkout" id="checkout" hidden>
+        <div class="cart-total"><span>Total</span><span id="cart-total">$0.00</span></div>
+        <p class="checkout-note">Demo checkout &#183; No payment required. This order stays in your browser and is not sent to a coffee shop.</p>
+        <label for="customer-name">What name should we call?</label><input id="customer-name" name="customerName" autocomplete="given-name" placeholder="Your name" maxlength="60" required>
+        <button class="primary" type="submit">Place demo order <span aria-hidden="true">&#8594;</span></button>
+      </form>
+    </div>
+    <div class="dialog-content confirmation" id="confirmation" hidden role="status"><div class="success-icon" aria-hidden="true">&#10003;</div><h3>That's a little joy, ordered.</h3><p id="confirmation-message"></p><div class="order-summary" id="order-summary"></div><p>This is a demo confirmation only.<br>Your order has not been sent to a real shop.</p><button class="primary" id="keep-browsing" type="button">Back to the good stuff <span aria-hidden="true">&#8594;</span></button></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    const products = [
+      { id: 'latte', name: 'Signature Latte', category: 'coffee', price: 450, description: 'Rich espresso, silky milk. A classic for a reason.', image: 'images/latte.svg', tag: 'House favorite', position: 'center' },
+      { id: 'avocado', name: 'Avocado Toast', category: 'breakfast', price: 850, description: 'Sourdough, smashed avo & a little chili kick.', image: 'images/avocado.svg', tag: 'Fresh & wholesome', position: 'center' },
+      { id: 'cold-brew', name: 'Slow-Steeped Cold Brew', category: 'coffee', price: 475, description: 'Steeped for 18 hours. Smooth to the last sip.', image: 'images/cold-brew.svg', position: 'center' },
+      { id: 'croissant', name: 'Butter Croissant', category: 'breakfast', price: 375, description: 'Golden, flaky layers. Baked fresh every morning.', image: 'images/croissant.svg', tag: 'Baked daily', position: 'center' },
+      { id: 'cappuccino', name: 'Classic Cappuccino', category: 'coffee', price: 425, description: 'Bold espresso under a cloud of velvety foam.', image: 'images/cappuccino.svg', position: 'center' },
+      { id: 'pancakes', name: 'Sunday Pancakes', category: 'breakfast', price: 925, description: 'Fluffy stacks, sweet berries & maple syrup.', image: 'images/pancakes.svg', position: 'center' },
+      { id: 'matcha', name: 'Iced Matcha Latte', category: 'beverage', price: 550, description: 'Earthy matcha meets creamy milk, over ice.', image: 'images/matcha.svg', tag: 'A little green goodness', position: 'center' },
+      { id: 'orange', name: 'Fresh Orange Juice', category: 'beverage', price: 450, description: 'Nothing but sunshine. Freshly squeezed oranges.', image: 'images/orange.svg', position: 'center' }
+    ];
+    const categoryNames = { coffee: 'Coffee', breakfast: 'Breakfast', beverage: 'Beverage' };
+    const cart = new Map();
+    const money = cents => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(cents / 100);
+    const grid = document.getElementById('menu-grid');
+    const dialog = document.getElementById('cart-dialog');
+    const checkout = document.getElementById('checkout');
+    const nameInput = document.getElementById('customer-name');
+    let toastTimer;
+
+    function renderMenu(category = 'all') {
+      grid.innerHTML = products.filter(product => category === 'all' || product.category === category).map(product => `
+        <article class="product">
+          <div class="product-photo"><img src="${product.image}" alt="${product.name} illustration" width="640" height="480" loading="lazy" style="object-position:${product.position}">${product.tag ? `<span class="tag ${product.id === 'latte' ? 'orange' : ''}">${product.tag}</span>` : ''}</div>
+          <div class="product-body"><div class="product-category">${categoryNames[product.category]}</div><h3>${product.name}</h3><p>${product.description}</p>
+          <div class="product-bottom"><span class="price">${money(product.price)}</span><button class="add-button" type="button" data-add="${product.id}" aria-label="Add ${product.name} to bag">+</button></div></div>
+        </article>`).join('');
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.add('visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('visible'), 2600);
+    }
+
+    function cartTotal() {
+      return [...cart].reduce((total, [id, quantity]) => total + products.find(product => product.id === id).price * quantity, 0);
+    }
+
+    function renderCart() {
+      const count = [...cart.values()].reduce((total, quantity) => total + quantity, 0);
+      document.getElementById('cart-count').textContent = count;
+      document.getElementById('open-cart').setAttribute('aria-label', `Open shopping bag, ${count} ${count === 1 ? 'item' : 'items'}`);
+      document.getElementById('empty-cart').hidden = count > 0;
+      checkout.hidden = count === 0;
+      document.getElementById('cart-total').textContent = money(cartTotal());
+      document.getElementById('cart-items').innerHTML = [...cart].map(([id, quantity]) => {
+        const product = products.find(item => item.id === id);
+        return `<li class="cart-item"><img src="${product.image}" alt=""><div class="cart-item-detail"><h3>${product.name}</h3><p>${money(product.price * quantity)}</p><button class="remove-button" type="button" data-remove="${id}" aria-label="Remove ${product.name}">Remove</button></div><div class="quantity"><button type="button" data-change="${id}" data-delta="-1" aria-label="Decrease ${product.name} quantity">−</button><span aria-label="Quantity ${quantity}">${quantity}</span><button type="button" data-change="${id}" data-delta="1" aria-label="Increase ${product.name} quantity">+</button></div></li>`;
+      }).join('');
+    }
+
+    document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
+      document.querySelectorAll('.filter').forEach(filter => {
+        const active = filter === button;
+        filter.classList.toggle('active', active);
+        filter.setAttribute('aria-pressed', String(active));
+      });
+      renderMenu(button.dataset.category);
+    }));
+
+    grid.addEventListener('click', event => {
+      const button = event.target.closest('[data-add]');
+      if (!button) return;
+      const product = products.find(item => item.id === button.dataset.add);
+      cart.set(product.id, (cart.get(product.id) || 0) + 1);
+      renderCart();
+      showToast(`${product.name} added to your bag`);
+    });
+
+    document.getElementById('cart-items').addEventListener('click', event => {
+      const button = event.target.closest('button');
+      if (!button) return;
+      const id = button.dataset.remove || button.dataset.change;
+      const quantity = button.dataset.remove ? 0 : cart.get(id) + Number(button.dataset.delta);
+      if (quantity > 0) cart.set(id, quantity);
+      else cart.delete(id);
+      renderCart();
+      const matchingButton = [...document.querySelectorAll('#cart-items button')].find(item => item.dataset.change === id && item.dataset.delta === button.dataset.delta);
+      (matchingButton || document.querySelector('#cart-items button') || document.getElementById('close-cart')).focus();
+    });
+
+    document.getElementById('open-cart').addEventListener('click', () => {
+      document.getElementById('cart-content').hidden = false;
+      document.getElementById('confirmation').hidden = true;
+      document.getElementById('cart-title').textContent = 'Your little pick-me-up.';
+      renderCart();
+      dialog.showModal();
+    });
+    document.getElementById('close-cart').addEventListener('click', () => dialog.close());
+    document.getElementById('keep-browsing').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      const bounds = dialog.getBoundingClientRect();
+      if (event.target === dialog && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom)) dialog.close();
+    });
+    nameInput.addEventListener('input', () => nameInput.setCustomValidity(''));
+    checkout.addEventListener('submit', event => {
+      event.preventDefault();
+      if (!cart.size) return;
+      const name = nameInput.value.trim();
+      if (!name) {
+        nameInput.setCustomValidity('Please enter your name, not just spaces.');
+        nameInput.reportValidity();
+        return;
+      }
+      const total = cartTotal();
+      const summary = document.getElementById('order-summary');
+      summary.replaceChildren();
+      const heading = document.createElement('strong');
+      heading.textContent = 'Your demo order';
+      const list = document.createElement('ul');
+      for (const [id, quantity] of cart) {
+        const product = products.find(item => item.id === id);
+        const item = document.createElement('li');
+        item.textContent = `${quantity} × ${product.name} — ${money(product.price * quantity)}`;
+        list.append(item);
+      }
+      const totalLine = document.createElement('strong');
+      totalLine.textContent = `Total: ${money(total)}`;
+      summary.append(heading, list, totalLine);
+      document.getElementById('confirmation-message').textContent = `Thanks, ${name}! Your demo order is confirmed. Here's what you picked:`;
+      cart.clear();
+      checkout.reset();
+      renderCart();
+      document.getElementById('cart-title').textContent = 'A good choice, indeed.';
+      document.getElementById('cart-content').hidden = true;
+      document.getElementById('confirmation').hidden = false;
+      document.getElementById('keep-browsing').focus();
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderMenu();
+    renderCart();
+  </script>
+</body>
+</html>
