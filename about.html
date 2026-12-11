@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="Meet Daybreak Coffee & Company: thoughtfully brewed coffee, food made with care, and a little corner of calm.">
+  <title>Our Story | Daybreak Coffee & Company</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root { --green:#183c32; --cream:#f7f6f0; --orange:#d9643b; --muted:#71766b; --line:#dedfd5; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:110px; }
+    body { margin:0; background:var(--cream); color:var(--green); font-family:'DM Sans',sans-serif; }
+    a { color:inherit; text-decoration:none; }
+    a:focus-visible,button:focus-visible { outline:3px solid var(--orange); outline-offset:5px; }
+    .wrap { max-width:1240px; margin:auto; padding:0 48px; }
+    .announcement { padding:10px 16px; background:var(--green); color:#f5f3e8; text-align:center; font-size:10px; letter-spacing:1.6px; }
+    .announcement span { color:#d8b98a; }
+    header { background:var(--cream); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+    .header-inner { min-height:88px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { display:flex; align-items:center; gap:10px; }
+    .brand svg { width:37px; height:37px; }
+    .brand-name { display:block; font-family:Manrope,sans-serif; font-size:25px; font-weight:800; letter-spacing:-1.3px; }
+    .brand small { display:block; text-align:center; font-size:8px; letter-spacing:3px; }
+    nav { display:flex; align-items:center; gap:30px; font-size:12px; font-weight:600; }
+    nav a:hover { color:var(--orange); }
+    nav [aria-current] { color:var(--orange); }
+    .button { display:inline-flex; justify-content:center; align-items:center; gap:25px; padding:15px 21px; border:1px solid var(--green); border-radius:5px; background:var(--green); color:white; font-size:12px; font-weight:600; }
+    .button:hover { background:#285447; }
+    .header-cta { padding:11px 16px; background:transparent; color:var(--green); border-color:#bec7bb; }
+    .header-cta:hover { color:white; }
+    .eyebrow { display:flex; align-items:center; gap:9px; font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
+    .eyebrow::before { content:""; width:6px; height:6px; border-radius:50%; background:var(--orange); }
+    .kicker { color:var(--orange); font-size:10px; text-transform:uppercase; letter-spacing:2px; font-weight:700; }
+    h1,h2,h3 { font-family:Manrope,sans-serif; }
+    h1 { font-size:64px; font-weight:500; line-height:1.1; letter-spacing:-3.4px; margin:24px 0; }
+    h1 em,h2 em { color:var(--orange); font-family:Georgia,serif; font-weight:400; }
+    h2 { font-size:36px; font-weight:500; letter-spacing:-1.5px; line-height:1.2; margin:13px 0 20px; }
+    p { font-size:14px; line-height:1.9; color:var(--muted); }
+    .hero { display:grid; grid-template-columns:1fr 1fr; gap:62px; align-items:center; padding-top:54px; padding-bottom:64px; }
+    .hero-copy>p { max-width:390px; margin-bottom:29px; }
+    .hero-note { display:flex; align-items:center; gap:9px; margin-top:29px; color:var(--muted); font-size:10px; }
+    .hero-note svg { width:21px; height:21px; color:var(--orange); }
+    .hero-visual { position:relative; }
+    .hero-visual>img { display:block; width:100%; height:465px; object-fit:cover; border-radius:120px 10px 10px 10px; background:#cab794; }
+    .image-note { position:absolute; bottom:22px; left:-24px; display:flex; align-items:center; gap:13px; border:1px solid var(--line); border-radius:7px; background:var(--cream); padding:17px 21px; box-shadow:0 5px 20px #0000000a; }
+    .image-note>span { color:var(--orange); font-size:29px; }
+    .image-note strong { display:block; font-size:12px; font-weight:500; }
+    .image-note small { display:block; color:var(--muted); font-size:10px; margin-top:5px; }
+    .stamp { position:absolute; right:-17px; top:24px; width:90px; height:90px; border:5px solid var(--cream); border-radius:50%; background:#e8c884; display:flex; flex-direction:column; align-items:center; justify-content:center; transform:rotate(12deg); font-size:9px; text-transform:uppercase; letter-spacing:1px; line-height:1.6; }
+    .stamp span { font-size:26px; line-height:1.2; }
+    .values-strip { border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .values-inner { display:flex; align-items:center; justify-content:space-between; gap:20px; padding-top:23px; padding-bottom:23px; }
+    .values-inner span { display:flex; align-items:center; gap:10px; font-size:11px; }
+    .values-inner b { color:var(--orange); font-size:18px; font-weight:400; }
+    .company { padding-top:72px; padding-bottom:66px; }
+    .company-top { display:grid; grid-template-columns:1fr 1fr; gap:62px; align-items:start; }
+    .company-top h2 { max-width:390px; }
+    .company-top p { margin:0 0 17px; font-size:13px; }
+    .signature { font-family:Georgia,serif; font-size:23px; font-style:italic; margin:22px 0 0; }
+    .signature small { display:block; color:var(--muted); font-family:'DM Sans',sans-serif; font-size:10px; font-style:normal; margin-top:9px; }
+    .value-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:39px; }
+    .value-card { background:#eeefe5; border:1px solid #e2e4d8; border-radius:7px; padding:27px; }
+    .value-card svg { width:28px; height:28px; color:#6c805b; }
+    .value-card h3 { font-size:16px; font-weight:600; margin:18px 0 10px; letter-spacing:-.4px; }
+    .value-card p { font-size:12px; margin:0; line-height:1.85; }
+    .testimonials { background:#eaece1; border-top:1px solid #e0e3d5; padding:60px 0 58px; }
+    .section-heading { text-align:center; }
+    .section-heading h2 { margin-bottom:12px; }
+    .section-heading p { margin:0; font-size:12px; }
+    .quotes { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:32px; }
+    .testimonial-carousel.enhanced { display:grid; grid-template-columns:44px minmax(0,1fr) 44px; align-items:center; gap:16px; margin-top:32px; }
+    .testimonial-carousel.enhanced .quotes { grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:0; min-width:0; }
+    .testimonial-carousel.enhanced .quote-card { min-width:0; min-height:200px; padding:20px; }
+    .testimonial-carousel.enhanced blockquote { font-size:13px; line-height:1.75; margin:14px 0 18px; }
+    [hidden] { display:none!important; }
+    .carousel-arrow { width:44px; height:44px; display:grid; place-items:center; border:1px solid #bdc7b6; border-radius:50%; background:var(--cream); color:var(--green); cursor:pointer; }
+    .carousel-arrow:hover { background:var(--green); color:white; border-color:var(--green); }
+    .carousel-arrow svg { width:20px; height:20px; }
+    .carousel-status { margin:18px 0 0; text-align:center; font-size:11px; letter-spacing:1px; }
+    .quote-card { margin:0; display:flex; flex-direction:column; background:var(--cream); border:1px solid #dde0d3; border-radius:8px; padding:27px; }
+    .stars { color:#b86638; letter-spacing:3px; font-size:12px; }
+    blockquote { margin:19px 0 25px; font-size:14px; line-height:1.85; letter-spacing:-.15px; flex:1; }
+    figcaption { display:flex; gap:11px; align-items:center; }
+    .avatar { width:36px; height:36px; border-radius:50%; display:grid; place-items:center; background:#dfcbb4; font-size:11px; font-weight:600; }
+    .quote-card:nth-child(2) .avatar { background:#c9d3b7; }
+    .quote-card:nth-child(3) .avatar { background:#e4cea2; }
+    figcaption strong { font-size:11px; font-weight:600; }
+    figcaption small { display:block; margin-top:4px; font-size:9px; color:var(--muted); }
+    .sample-note { text-align:center; font-size:10px; margin:23px 0 0; }
+    .closing { display:flex; align-items:center; justify-content:space-between; gap:30px; padding-top:47px; padding-bottom:47px; }
+    .closing h2 { font-size:29px; margin:0 0 8px; }
+    .closing p { font-size:12px; margin:0; }
+    footer { background:var(--green); color:#f0f0df; }
+    .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:20px; padding-top:26px; padding-bottom:26px; }
+    .footer-brand { font-family:Manrope,sans-serif; font-size:20px; font-weight:700; letter-spacing:-.7px; }
+    footer p { color:#b5c3b4; font-size:10px; margin:0; }
+    .footer-links { display:flex; gap:20px; font-size:10px; }
+    .footer-links a:hover { text-decoration:underline; }
+    @media(max-width:1000px) {
+      .wrap { padding-left:30px; padding-right:30px; }
+      .hero,.company-top { gap:35px; }
+      h1 { font-size:53px; }
+      .hero-visual>img { height:430px; }
+      .value-cards,.quotes { gap:16px; }
+      .value-card,.quote-card { padding:23px; }
+    }
+    @media(max-width:760px) {
+      .wrap { padding-left:22px; padding-right:22px; }
+      .header-inner { min-height:76px; gap:15px; }
+      .brand-name { font-size:22px; }
+      .brand svg { width:30px; }
+      nav { gap:18px; font-size:11px; }
+      .header-cta { display:none; }
+      .hero { grid-template-columns:1fr; padding-top:38px; padding-bottom:38px; gap:32px; }
+      h1 { max-width:500px; font-size:56px; }
+      .hero-copy>p { max-width:480px; }
+      .hero-visual { margin-left:13px; margin-right:8px; }
+      .hero-visual>img { height:410px; border-top-left-radius:90px; }
+      .image-note { left:-13px; }
+      .stamp { right:-12px; }
+      .values-inner { flex-wrap:wrap; justify-content:center; gap:15px 25px; }
+      .values-inner span { font-size:10px; }
+      .company { padding-top:43px; padding-bottom:43px; }
+      .company-top { grid-template-columns:1fr; gap:25px; }
+      .company-top h2 { max-width:500px; }
+      .value-cards,.quotes { grid-template-columns:1fr; }
+      .value-cards { margin-top:29px; }
+      .value-card { padding:25px; }
+      .value-card h3 { margin-top:12px; }
+      .testimonials { padding:43px 0; }
+      .quote-card { padding:26px; }
+      .testimonial-carousel.enhanced { grid-template-columns:36px minmax(0,1fr) 36px; gap:10px; }
+      .testimonial-carousel.enhanced .quotes { grid-template-columns:minmax(0,1fr); }
+      .testimonial-carousel.enhanced .quote-card { min-height:220px; padding:20px; }
+      .testimonial-carousel.enhanced .quote-card:nth-child(n+2) { display:none; }
+      .carousel-arrow { width:36px; height:36px; }
+      blockquote { margin-bottom:22px; }
+      .closing { align-items:flex-start; flex-direction:column; gap:22px; padding-top:36px; padding-bottom:36px; }
+      .footer-inner { flex-wrap:wrap; }
+      footer p { width:100%; }
+    }
+    @media(max-width:420px) {
+      .announcement { font-size:8px; letter-spacing:1px; }
+      .brand { gap:6px; }
+      .brand-name { font-size:20px; }
+      .brand small { font-size:7px; letter-spacing:2px; }
+      nav { gap:13px; }
+      h1 { font-size:47px; letter-spacing:-2.5px; }
+      h2 { font-size:30px; }
+      .hero-visual>img { height:335px; }
+      .image-note { padding:13px 15px; }
+      .image-note strong { font-size:11px; }
+      .image-note small { font-size:9px; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <div class="announcement">GOOD MORNINGS START HERE. <span>GREAT COFFEE, EVEN BETTER COMPANY.</span></div>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="./home.html" aria-label="Daybreak Coffee home">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 25h30M9 22a11 11 0 0 1 22 0M20 3v5M6 9l4 4M34 9l-4 4M2 19h5M33 19h5M10 30h20M14 35h12"/></svg>
+        <span><span class="brand-name">daybreak</span><small>COFFEE & COMPANY</small></span>
+      </a>
+      <nav aria-label="Main navigation"><a href="./home.html">Home</a><a href="./about.html" aria-current="page">Our story</a><a href="#testimonials">Kind words</a></nav>
+      <a class="button header-cta" href="./home.html#menu">Explore our menu <span aria-hidden="true">&#8599;</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="wrap hero" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <div class="eyebrow">A good cup. A better connection.</div>
+        <h1 id="hero-heading">Good coffee.<br>Good people.<br>A little <em>Daybreak.</em></h1>
+        <p>Behind every cup is a little care, a lot of curiosity, and a belief that your everyday moments deserve something special.</p>
+        <a class="button" href="#company">Get to know us <span aria-hidden="true">&#8595;</span></a>
+        <div class="hero-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 9h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V9Zm14 1h2a3 3 0 0 1 0 6h-2M6 5V2m4 3V1m4 4V2"/></svg>Crafted with care. Shared with love.</div>
+      </div>
+      <div class="hero-visual">
+        <img src="./images/coffee-making.svg" width="960" height="760" alt="Illustration of a barista pouring steamed milk into a green coffee cup beside a brass espresso machine" fetchpriority="high">
+        <div class="stamp" aria-label="Made with love"><small>Small rituals</small><span aria-hidden="true">&#9728;</span><small>Big heart</small></div>
+        <div class="image-note"><span aria-hidden="true">&#10043;</span><div><strong>A little care in every cup.</strong><small>From the first pour to the last sip.</small></div></div>
+      </div>
+    </section>
+    <div class="values-strip"><div class="wrap values-inner"><span><b aria-hidden="true">&#10043;</b> Thoughtfully brewed</span><span><b aria-hidden="true">&#9825;</b> Food made with care</span><span><b aria-hidden="true">&#9728;</b> A warm welcome, always</span><span><b aria-hidden="true">&#8599;</b> Your everyday escape</span></div></div>
+    <section class="wrap company" id="company" aria-labelledby="company-heading">
+      <div class="company-top">
+        <div><div class="kicker">More than a coffee shop</div><h2 id="company-heading">A familiar place.<br>A fresh perspective.</h2><div class="signature">There's always a seat for you.<small>With love, the Daybreak crew</small></div></div>
+        <div><p>Daybreak Coffee & Company is built around a simple idea: a good day can start with a small moment. A freshly brewed coffee. A breakfast you look forward to. A friendly hello that feels like home.</p><p>Our approach is thoughtful, not complicated. We focus on coffee prepared with intention, comforting food, and a welcoming space where you can pause, catch up, or find your own little corner of calm.</p><p>Whether you're grabbing your usual on the way to work or settling in for a slow morning, we're here to make the everyday feel a little brighter.</p></div>
+      </div>
+      <div class="value-cards">
+        <article class="value-card"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 12h17v9a6 6 0 0 1-6 6h-5a6 6 0 0 1-6-6v-9Zm17 2h3a4 4 0 0 1 0 8h-3M10 8V4m5 4V2m5 6V4"/></svg><h3>A better brew.</h3><p>We take the time to get the little things right, from a balanced espresso to the silky finish of your favorite latte.</p></article>
+        <article class="value-card"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 16c-6-10 5-17 9-8 4-9 15-2 9 8L16 27 7 16Z"/></svg><h3>Care in the details.</h3><p>Good ingredients, thoughtful preparation, and feel-good bites. Simple things, made with a whole lot of heart.</p></article>
+        <article class="value-card"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="10" r="4"/><path d="M4 27v-4a8 8 0 0 1 16 0v4M22 7a4 4 0 0 1 0 8m2 4a7 7 0 0 1 4 8"/></svg><h3>Room for everyone.</h3><p>Your morning ritual, your afternoon reset, your table for two. Whatever brings you in, make yourself at home.</p></article>
+      </div>
+    </section>
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="wrap">
+        <div class="section-heading"><div class="kicker">Good coffee brings us together</div><h2 id="testimonials-heading">A little love from our <em>regulars.</em></h2><p>The kind of moments we'd love to be part of.</p></div>
+        <div class="testimonial-carousel" role="group" aria-roledescription="carousel" aria-label="Customer testimonials">
+          <button class="carousel-arrow" id="previous-testimonial" type="button" aria-label="Previous testimonial" aria-controls="testimonial-slides" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+          <div class="quotes" id="testimonial-slides">
+          <figure class="quote-card"><div class="stars" aria-label="Sample five-star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;The latte is my morning highlight. It's the kind of place where you come for the coffee and stay because it just feels good.&rdquo;</blockquote><figcaption><span class="avatar" aria-hidden="true">JL</span><div><strong>Jamie L.</strong><small>Sample customer testimonial</small></div></figcaption></figure>
+          <figure class="quote-card"><div class="stars" aria-label="Sample five-star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;A flaky croissant, a really good cappuccino, and a quiet corner. Honestly, that's my idea of a perfect Saturday.&rdquo;</blockquote><figcaption><span class="avatar" aria-hidden="true">AK</span><div><strong>Alex K.</strong><small>Sample customer testimonial</small></div></figcaption></figure>
+          <figure class="quote-card"><div class="stars" aria-label="Sample five-star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;Warm smiles, lovely coffee, and the best little break in a busy day. Daybreak feels like a neighborhood should feel.&rdquo;</blockquote><figcaption><span class="avatar" aria-hidden="true">MS</span><div><strong>Morgan S.</strong><small>Sample customer testimonial</small></div></figcaption></figure>
+          </div>
+          <button class="carousel-arrow" id="next-testimonial" type="button" aria-label="Next testimonial" aria-controls="testimonial-slides" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+        </div>
+        <p class="carousel-status" id="testimonial-status" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+        <p class="sample-note">Illustrative testimonials for this demo website, not verified customer reviews.</p>
+      </div>
+    </section>
+    <section class="wrap closing" aria-labelledby="closing-heading"><div><h2 id="closing-heading">Your next good morning starts here.</h2><p>Find your favorite cup, a comforting bite, and a little joy.</p></div><a class="button" href="./home.html#menu">Find your new usual <span aria-hidden="true">&#8599;</span></a></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="footer-brand" href="./home.html">daybreak <span aria-hidden="true">&#9728;</span></a><div class="footer-links"><a href="./home.html">Home</a><a href="#company">Our company</a><a href="#testimonials">Testimonials</a></div><p>&copy; <span id="year">2026</span> Daybreak Coffee & Company</p></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const carousel = document.querySelector('.testimonial-carousel');
+    const slides = [...carousel.querySelectorAll('.quote-card')];
+    const previous = document.getElementById('previous-testimonial');
+    const next = document.getElementById('next-testimonial');
+    const status = document.getElementById('testimonial-status');
+    const slideContainer = document.getElementById('testimonial-slides');
+    let activeSlide = 0;
+
+    function showTestimonial(index) {
+      activeSlide = (index + slides.length) % slides.length;
+      slides.forEach((slide, slideIndex) => {
+        slide.setAttribute('role', 'group');
+        slide.setAttribute('aria-roledescription', 'slide');
+        slide.setAttribute('aria-label', `${slideIndex + 1} of ${slides.length}`);
+      });
+      for (let offset = 0; offset < slides.length; offset++) {
+        slideContainer.append(slides[(activeSlide + offset) % slides.length]);
+      }
+      const name = slides[activeSlide].querySelector('figcaption strong').textContent;
+      status.textContent = `${slides.length} testimonials — starting with ${name}`;
+    }
+
+    previous.addEventListener('click', () => showTestimonial(activeSlide - 1));
+    next.addEventListener('click', () => showTestimonial(activeSlide + 1));
+    carousel.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      event.preventDefault();
+      showTestimonial(activeSlide + (event.key === 'ArrowRight' ? 1 : -1));
+    });
+    carousel.classList.add('enhanced');
+    previous.hidden = false;
+    next.hidden = false;
+    status.hidden = false;
+    showTestimonial(0);
+  </script>
+</body>
+</html>
