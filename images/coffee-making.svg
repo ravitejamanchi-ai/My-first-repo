@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="760" viewBox="0 0 960 760" role="img" aria-labelledby="title description">
+  <title id="title">The art of making a cup of coffee</title>
+  <desc id="description">A barista pours steamed milk into a green coffee cup beside a warm brass espresso machine.</desc>
+  <defs>
+    <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#d5c4a5"/><stop offset="1" stop-color="#998d70"/></linearGradient>
+    <linearGradient id="brass" x2="1" y2="1"><stop stop-color="#e9d2a0"/><stop offset=".4" stop-color="#b49158"/><stop offset=".7" stop-color="#ddbe83"/><stop offset="1" stop-color="#8d6e42"/></linearGradient>
+    <linearGradient id="steel" x2="1" y2=".5"><stop stop-color="#e9e8df"/><stop offset=".3" stop-color="#9fa49b"/><stop offset=".6" stop-color="#f1eee3"/><stop offset="1" stop-color="#8c968b"/></linearGradient>
+    <linearGradient id="cup" x2="1" y2="1"><stop stop-color="#527461"/><stop offset=".6" stop-color="#274e3c"/><stop offset="1" stop-color="#17382e"/></linearGradient>
+    <radialGradient id="coffee"><stop stop-color="#d49a5d"/><stop offset="1" stop-color="#864b29"/></radialGradient>
+    <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#dfb48e"/><stop offset="1" stop-color="#b58060"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h960v760H0z"/>
+  <g fill="none" stroke="#f1e6cd" opacity=".17" stroke-width="2"><path d="M0 140h960M0 280h960M0 420h960M150 0v140m160 0v140M480 0v140m160 0v140M810 0v140M150 280v140m330-140v140m330-140v140"/></g>
+  <path d="M0 566 960 506v254H0Z" fill="#927052"/><path d="m0 651 960-67M0 723l960-69" stroke="#674b37" opacity=".28" stroke-width="3"/>
+  <ellipse cx="322" cy="539" rx="268" ry="49" fill="#39372c" opacity=".3" filter="url(#shadow)"/>
+  <path d="M69 130q0-24 25-24h390q27 0 27 26v373H69Z" fill="#675c44"/><path d="M85 126h407v254H85Z" fill="url(#brass)"/>
+  <path d="M106 144h365v22H106Z" fill="#f4ddb0" opacity=".5"/>
+  <circle cx="292" cy="230" r="43" fill="#645943"/><circle cx="292" cy="227" r="37" fill="#eee6cd"/><circle cx="292" cy="227" r="29" fill="none" stroke="#a49a7d" stroke-width="2"/>
+  <g stroke="#645e4e" stroke-width="3"><path d="m269 206 5 5m-11 17h7m47-22-5 5m10 17h-7m-23-26v7m0 18 13-13"/></g><circle cx="292" cy="227" r="4" fill="#645e4e"/>
+  <circle cx="145" cy="222" r="14" fill="#363d31"/><circle cx="441" cy="222" r="14" fill="#363d31"/><circle cx="145" cy="220" r="7" fill="#859476"/>
+  <path d="M90 340h400v54H90Z" fill="#6d725f"/><path d="M111 365h358v137H111Z" fill="#364335"/>
+  <path d="M231 348h121v38H231Z" fill="url(#steel)"/><path d="M252 386h81v22h-81Z" fill="#505948"/><path d="m291 408-3 81m15-81 3 81" stroke="#874a29" stroke-width="4"/>
+  <path d="M349 371h120" stroke="#26372c" stroke-width="20" stroke-linecap="round"/>
+  <path d="M92 501h398v38H92Z" fill="url(#steel)"/><g stroke="#586353" stroke-width="4"><path d="M112 512h350M112 524h350"/></g>
+  <path d="M134 474h38v22h-38Zm225 0h38v22h-38Z" fill="#1e2c24"/>
+  <g fill="#efecda"><path d="M131 65h64v42h-64Z"/><ellipse cx="163" cy="65" rx="32" ry="9"/><path d="M209 65h64v42h-64Z"/><ellipse cx="241" cy="65" rx="32" ry="9"/><path d="M287 65h64v42h-64Z"/><ellipse cx="319" cy="65" rx="32" ry="9"/></g>
+  <g fill="none" stroke="#ece7d6" stroke-width="8"><path d="M195 76q24-5 20 13-4 10-20 4m78-17q24-5 20 13-4 10-20 4m78-17q24-5 20 13-4 10-20 4"/></g>
+  <path d="M728 0h232v330l-115-59-101-95Z" fill="#254b3c"/><path d="M778 0h77l-48 210-79-57Z" fill="#d9cfb4"/><path d="m796 0-43 173" stroke="#aaa38a" stroke-width="3"/>
+  <path d="m960 350-154-96-93-81q-32-21-63 2l-51 39q-13 17 6 30l70-22q15-2 25 11l28 39 172 129Z" fill="url(#skin)"/>
+  <path d="m688 211 29 32m-53-25 30 32m-55-26 28 30" fill="none" stroke="#a67354" stroke-width="3" stroke-linecap="round"/>
+  <g transform="rotate(27 645 328)">
+    <path d="M571 226h138l-13 169q-51 25-105 0Z" fill="url(#steel)" stroke="#7e877d" stroke-width="2"/>
+    <ellipse cx="640" cy="226" rx="69" ry="20" fill="#bfc4b7"/><ellipse cx="640" cy="226" rx="59" ry="14" fill="#f8efda"/>
+    <path d="M709 258q85-15 68 61-5 26-73 24" fill="none" stroke="#e2e4d8" stroke-width="17"/>
+    <path d="M578 232 545 249l42 31Z" fill="url(#steel)"/><path d="m606 272 7 93" stroke="#fffdf2" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="556" cy="633" rx="151" ry="37" fill="#433c2b" opacity=".27" filter="url(#shadow)"/>
+  <ellipse cx="548" cy="615" rx="142" ry="50" fill="#bdc1a8"/><ellipse cx="548" cy="606" rx="139" ry="47" fill="#e8e4ce"/><ellipse cx="548" cy="606" rx="110" ry="31" fill="none" stroke="#cacdb5" stroke-width="2"/>
+  <path d="M638 484c91-34 99 80 8 77" fill="none" stroke="#294e3c" stroke-width="23"/><path d="M640 480c75-26 79 64 6 64" fill="none" stroke="#61816a" stroke-width="11"/>
+  <path d="M440 476q3 133 108 134 105-1 108-134Z" fill="url(#cup)"/><path d="M458 510q12 67 38 82" fill="none" stroke="#71917a" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  <ellipse cx="548" cy="476" rx="108" ry="56" fill="#eae6cd"/><ellipse cx="548" cy="474" rx="98" ry="47" fill="url(#coffee)"/>
+  <path d="M549 501c-15-16-53-24-49-43 3-17 32-11 49 6 14-17 45-23 48-6 4 19-32 27-48 43Z" fill="#f8edcf"/>
+  <path d="M549 480c-11-12-38-17-35-31 3-11 23-7 35 5 10-12 30-16 33-5 3 14-22 19-33 31Z" fill="#f8edcf" stroke="#b57c47" stroke-width="2"/>
+  <path d="M550 393q-19 30-1 58" stroke="#f9efd8" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M727 688q-57-104-40-169 17-31 43-12l36 21 194 60v158Z" fill="#315442"/>
+  <path d="m960 531-205-36-83 17q-21 8-13 26 6 9 27 3l45-5q15-1 17 14l-68 25q-18 6-11 21 6 9 22 3l58-17 30-23 181 57Z" fill="url(#skin)"/>
+  <path d="m710 535 38 3m-55 41 53-18" fill="none" stroke="#a67354" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#493526" transform="rotate(30 335 647)"><ellipse cx="335" cy="647" rx="11" ry="17"/><ellipse cx="371" cy="631" rx="10" ry="15"/><path d="M335 632q-6 14 0 29m36-43q-5 13 0 26" stroke="#a47a52" stroke-width="2" fill="none"/></g>
+</svg>

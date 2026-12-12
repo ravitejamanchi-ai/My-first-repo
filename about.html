@@ -15,21 +15,8 @@
     a { color:inherit; text-decoration:none; }
     a:focus-visible,button:focus-visible { outline:3px solid var(--orange); outline-offset:5px; }
     .wrap { max-width:1240px; margin:auto; padding:0 48px; }
-    .announcement { padding:10px 16px; background:var(--green); color:#f5f3e8; text-align:center; font-size:10px; letter-spacing:1.6px; }
-    .announcement span { color:#d8b98a; }
-    header { background:var(--cream); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
-    .header-inner { min-height:88px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
-    .brand { display:flex; align-items:center; gap:10px; }
-    .brand svg { width:37px; height:37px; }
-    .brand-name { display:block; font-family:Manrope,sans-serif; font-size:25px; font-weight:800; letter-spacing:-1.3px; }
-    .brand small { display:block; text-align:center; font-size:8px; letter-spacing:3px; }
-    nav { display:flex; align-items:center; gap:30px; font-size:12px; font-weight:600; }
-    nav a:hover { color:var(--orange); }
-    nav [aria-current] { color:var(--orange); }
     .button { display:inline-flex; justify-content:center; align-items:center; gap:25px; padding:15px 21px; border:1px solid var(--green); border-radius:5px; background:var(--green); color:white; font-size:12px; font-weight:600; }
     .button:hover { background:#285447; }
-    .header-cta { padding:11px 16px; background:transparent; color:var(--green); border-color:#bec7bb; }
-    .header-cta:hover { color:white; }
     .eyebrow { display:flex; align-items:center; gap:9px; font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
     .eyebrow::before { content:""; width:6px; height:6px; border-radius:50%; background:var(--orange); }
     .kicker { color:var(--orange); font-size:10px; text-transform:uppercase; letter-spacing:2px; font-weight:700; }
@@ -108,11 +95,6 @@
     }
     @media(max-width:760px) {
       .wrap { padding-left:22px; padding-right:22px; }
-      .header-inner { min-height:76px; gap:15px; }
-      .brand-name { font-size:22px; }
-      .brand svg { width:30px; }
-      nav { gap:18px; font-size:11px; }
-      .header-cta { display:none; }
       .hero { grid-template-columns:1fr; padding-top:38px; padding-bottom:38px; gap:32px; }
       h1 { max-width:500px; font-size:56px; }
       .hero-copy>p { max-width:480px; }
@@ -142,11 +124,6 @@
       footer p { width:100%; }
     }
     @media(max-width:420px) {
-      .announcement { font-size:8px; letter-spacing:1px; }
-      .brand { gap:6px; }
-      .brand-name { font-size:20px; }
-      .brand small { font-size:7px; letter-spacing:2px; }
-      nav { gap:13px; }
       h1 { font-size:47px; letter-spacing:-2.5px; }
       h2 { font-size:30px; }
       .hero-visual>img { height:335px; }
@@ -156,17 +133,18 @@
     }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
   </style>
+  <link rel="stylesheet" href="./header.css">
 </head>
 <body>
-  <div class="announcement">GOOD MORNINGS START HERE. <span>GREAT COFFEE, EVEN BETTER COMPANY.</span></div>
+  <div class="top-note">GOOD MORNINGS START HERE. <span>GREAT COFFEE, EVEN BETTER COMPANY.</span></div>
   <header>
     <div class="wrap header-inner">
       <a class="brand" href="./home.html" aria-label="Daybreak Coffee home">
         <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 25h30M9 22a11 11 0 0 1 22 0M20 3v5M6 9l4 4M34 9l-4 4M2 19h5M33 19h5M10 30h20M14 35h12"/></svg>
         <span><span class="brand-name">daybreak</span><small>COFFEE & COMPANY</small></span>
       </a>
-      <nav aria-label="Main navigation"><a href="./home.html">Home</a><a href="./about.html" aria-current="page">Our story</a><a href="#testimonials">Kind words</a></nav>
-      <a class="button header-cta" href="./home.html#menu">Explore our menu <span aria-hidden="true">&#8599;</span></a>
+      <nav aria-label="Main navigation"><a class="page-link" href="./home.html">Home</a><a class="section-link" href="./home.html#menu">Our menu</a><a class="page-link" href="./about.html" aria-current="page">Our story</a><a class="section-link" href="./home.html#visit">Visit us</a></nav>
+      <button class="cart-toggle" id="open-cart" type="button" aria-label="Open shopping bag on home page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M9 8V5a3 3 0 0 1 6 0v3"/></svg><span class="cart-word">Your bag</span><span class="cart-count" id="cart-count">0</span></button>
     </div>
   </header>
   <main>
@@ -217,6 +195,9 @@
   <footer><div class="wrap footer-inner"><a class="footer-brand" href="./home.html">daybreak <span aria-hidden="true">&#9728;</span></a><div class="footer-links"><a href="./home.html">Home</a><a href="#company">Our company</a><a href="#testimonials">Testimonials</a></div><p>&copy; <span id="year">2026</span> Daybreak Coffee & Company</p></div></footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('open-cart').addEventListener('click', () => {
+      location.href = './home.html#cart';
+    });
     const carousel = document.querySelector('.testimonial-carousel');
     const slides = [...carousel.querySelectorAll('.quote-card')];
     const previous = document.getElementById('previous-testimonial');
